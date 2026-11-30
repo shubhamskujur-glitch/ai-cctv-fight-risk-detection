@@ -1,0 +1,34 @@
+2026-11-26 23:04:09,592 windows train/val/test = 2898/627/832 (clips 471/100/107; 1352 augmented train windows)
+2026-11-26 23:04:44,671 [gru] epoch 1 train_loss 0.3169 val_loss 0.2410 val_auc 0.9648
+2026-11-26 23:04:44,846 [gru] epoch 2 train_loss 0.1802 val_loss 0.2408 val_auc 0.9681
+2026-11-26 23:04:45,020 [gru] epoch 3 train_loss 0.1362 val_loss 0.2512 val_auc 0.9704
+2026-11-26 23:04:45,181 [gru] epoch 4 train_loss 0.0975 val_loss 0.2807 val_auc 0.9686
+2026-11-26 23:04:45,390 [gru] epoch 5 train_loss 0.0694 val_loss 0.3593 val_auc 0.9602
+2026-11-26 23:04:45,590 [gru] epoch 6 train_loss 0.0594 val_loss 0.3893 val_auc 0.9612
+2026-11-26 23:04:45,789 [gru] epoch 7 train_loss 0.0471 val_loss 0.4329 val_auc 0.9557
+2026-11-26 23:04:45,964 [gru] epoch 8 train_loss 0.0275 val_loss 0.4681 val_auc 0.9626
+2026-11-26 23:04:46,124 [gru] epoch 9 train_loss 0.0212 val_loss 0.6481 val_auc 0.9460
+2026-11-26 23:04:46,285 [gru] epoch 10 train_loss 0.0286 val_loss 0.4521 val_auc 0.9614
+2026-11-26 23:04:46,448 [gru] epoch 11 train_loss 0.0147 val_loss 0.4580 val_auc 0.9646
+2026-11-26 23:04:46,612 [gru] epoch 12 train_loss 0.0115 val_loss 0.5550 val_auc 0.9599
+2026-11-26 23:04:46,801 [gru] epoch 13 train_loss 0.0057 val_loss 0.5967 val_auc 0.9622
+2026-11-26 23:04:47,007 [gru] epoch 14 train_loss 0.0040 val_loss 0.7199 val_auc 0.9559
+2026-11-26 23:04:47,203 [gru] epoch 15 train_loss 0.0049 val_loss 0.6585 val_auc 0.9607
+2026-11-26 23:04:47,203 [gru] early stopping at epoch 15 (best val AUC 0.9704)
+2026-11-26 23:04:47,509 export parity checks passed (HGB, MLP)
+2026-11-26 23:04:51,899 validation ranking: {"lr_hand": 0.841, "hgb_hand": 0.8688, "lr_cnn": 0.8888, "mlp_fusion": 0.9305, "gru_seq": 0.9204, "ensemble": 0.9301}
+2026-11-26 23:04:51,899 selected: mlp_fusion
+2026-11-26 23:05:09,351 5-fold grouped CV lr_hand: 0.821 ± 0.046
+2026-11-26 23:05:51,030 5-fold grouped CV hgb_hand: 0.843 ± 0.020
+2026-11-26 23:06:02,134 5-fold grouped CV lr_cnn: 0.870 ± 0.005
+2026-11-26 23:06:20,609 5-fold grouped CV mlp_fusion: 0.861 ± 0.028
+2026-11-26 23:06:20,612 
+| Model | Val score | Test ROC-AUC | Test PR-AUC | Acc | Precision | Recall | F1 | FPR | FNR |
+|---|---|---|---|---|---|---|---|---|---|
+| lr_hand | 0.841 | 0.845 | 0.799 | 0.757 | 0.732 | 0.788 | 0.759 | 0.273 | 0.212 |
+| hgb_hand | 0.869 | 0.847 | 0.835 | 0.766 | 0.721 | 0.846 | 0.779 | 0.309 | 0.154 |
+| lr_cnn | 0.889 | 0.894 | 0.850 | 0.776 | 0.706 | 0.923 | 0.800 | 0.364 | 0.077 |
+| mlp_fusion **(selected)** | 0.930 | 0.905 | 0.862 | 0.832 | 0.905 | 0.731 | 0.809 | 0.073 | 0.269 |
+| gru_seq | 0.920 | 0.893 | 0.902 | 0.748 | 0.667 | 0.962 | 0.787 | 0.455 | 0.038 |
+| ensemble | 0.930 | 0.909 | 0.867 | 0.804 | 0.792 | 0.808 | 0.800 | 0.200 | 0.192 |
+2026-11-26 23:06:20,612 done in 133s

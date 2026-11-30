@@ -1,0 +1,398 @@
+2026-11-26 23:01:10,282 indicator thresholds from normal train windows: {"closing_speed": 12.774816513061523, "contact_iou": 0.15, "contact_dist": 0.6, "interact_flow": 0.3700592190027237, "motion_slope": 0.10902507088435621, "accel": 5.859891762733464, "aspect_rate": 0.34609705209732056, "run_speed": 1.6}
+2026-11-26 23:01:10,698 scale 0.6 -> HIGH cut 77.4 MEDIUM cut 42.5 | val fight windows >= HIGH: 0.834
+2026-11-26 23:01:11,197 scale 0.8 -> HIGH cut 77.4 MEDIUM cut 46.6 | val fight windows >= HIGH: 0.840
+2026-11-26 23:01:11,674 scale 1.0 -> HIGH cut 78.3 MEDIUM cut 51.8 | val fight windows >= HIGH: 0.837
+2026-11-26 23:01:12,128 scale 1.2 -> HIGH cut 80.0 MEDIUM cut 56.9 | val fight windows >= HIGH: 0.837
+2026-11-26 23:01:13,408 {
+  "levels": {
+    "medium": 46.64322357734858,
+    "high": 77.44784252364862
+  },
+  "weights": {
+    "fight": 0.95,
+    "rapid_approach": 0.24,
+    "repeated_contact": 0.27999999999999997,
+    "intense_interaction": 0.24,
+    "escalating_motion": 0.2,
+    "sudden_aggressive": 0.2,
+    "chasing": 0.36000000000000004,
+    "fall_struggle": 0.27999999999999997,
+    "anomaly": 0.24
+  },
+  "thresholds": {
+    "closing_speed": 12.774816513061523,
+    "contact_iou": 0.15,
+    "contact_dist": 0.6,
+    "interact_flow": 0.3700592190027237,
+    "motion_slope": 0.10902507088435621,
+    "accel": 5.859891762733464,
+    "aspect_rate": 0.34609705209732056,
+    "run_speed": 1.6
+  },
+  "test_normal_windows": {
+    "LOW": 0.8843537414965986,
+    "MEDIUM": 0.06802721088435375,
+    "HIGH": 0.0,
+    "CRITICAL": 0.047619047619047616
+  },
+  "test_fight_windows": {
+    "LOW": 0.10031347962382445,
+    "MEDIUM": 0.0438871473354232,
+    "HIGH": 0.0,
+    "CRITICAL": 0.8557993730407524
+  },
+  "test_airtlab_hard_negatives(hug/highfive/...)": {
+    "LOW": 0.923728813559322,
+    "MEDIUM": 0.05084745762711865,
+    "HIGH": 0.0,
+    "CRITICAL": 0.025423728813559324
+  },
+  "test_window_count": {
+    "normal": 147,
+    "fight": 319,
+    "hard_neg": 118
+  },
+  "risk_score_auc_fight_vs_normal_windows": 0.9363657688780842,
+  "indicator_fire_rate(>=0.5)": {
+    "rapid_approach": {
+      "normal": 0.0,
+      "fight": 0.0
+    },
+    "repeated_contact": {
+      "normal": 0.6122448979591837,
+      "fight": 0.6081504702194357
+    },
+    "intense_interaction": {
+      "normal": 0.0,
+      "fight": 0.0
+    },
+    "escalating_motion": {
+      "normal": 0.013605442176870748,
+      "fight": 0.018808777429467086
+    },
+    "sudden_aggressive": {
+      "normal": 0.006802721088435374,
+      "fight": 0.0
+    },
+    "chasing": {
+      "normal": 0.0,
+      "fight": 0.0
+    },
+    "fall_struggle": {
+      "normal": 0.0,
+      "fight": 0.0
+    }
+  },
+  "ucsd_normal_crowd_windows": {
+    "LOW": 0.015151515151515152,
+    "MEDIUM": 0.010822510822510822,
+    "HIGH": 0.0,
+    "CRITICAL": 0.974025974025974
+  },
+  "ucsd_mean_persons_per_frame": 8.40002727508545
+}
+2026-11-26 23:06:59,988 indicator thresholds from normal train windows: {"closing_speed": 12.774816513061523, "contact_iou": 0.15, "contact_dist": 0.6, "contact_frac": 0.9, "interact_flow": 0.3700592190027237, "motion_slope": 0.10902507088435621, "accel": 5.859891762733464, "aspect_rate": 0.34609705209732056, "run_speed": 1.6}
+2026-11-26 23:07:00,359 scale 0.6 -> HIGH cut 71.9 MEDIUM cut 37.2 | val fight windows >= HIGH: 0.871
+2026-11-26 23:07:00,758 scale 0.8 -> HIGH cut 71.9 MEDIUM cut 39.5 | val fight windows >= HIGH: 0.877
+2026-11-26 23:07:01,146 scale 1.0 -> HIGH cut 71.9 MEDIUM cut 41.7 | val fight windows >= HIGH: 0.890
+2026-11-26 23:07:01,506 scale 1.2 -> HIGH cut 72.9 MEDIUM cut 45.8 | val fight windows >= HIGH: 0.887
+2026-11-26 23:07:02,408 {
+  "levels": {
+    "medium": 41.706769111943665,
+    "high": 71.88193073196152
+  },
+  "weights": {
+    "fight": 0.95,
+    "rapid_approach": 0.3,
+    "repeated_contact": 0.35,
+    "intense_interaction": 0.3,
+    "escalating_motion": 0.25,
+    "sudden_aggressive": 0.25,
+    "chasing": 0.45,
+    "fall_struggle": 0.35,
+    "anomaly": 0.3
+  },
+  "thresholds": {
+    "closing_speed": 12.774816513061523,
+    "contact_iou": 0.15,
+    "contact_dist": 0.6,
+    "contact_frac": 0.9,
+    "interact_flow": 0.3700592190027237,
+    "motion_slope": 0.10902507088435621,
+    "accel": 5.859891762733464,
+    "aspect_rate": 0.34609705209732056,
+    "run_speed": 1.6
+  },
+  "test_normal_windows": {
+    "LOW": 0.8571428571428571,
+    "MEDIUM": 0.08843537414965986,
+    "HIGH": 0.006802721088435374,
+    "CRITICAL": 0.047619047619047616
+  },
+  "test_fight_windows": {
+    "LOW": 0.11285266457680251,
+    "MEDIUM": 0.034482758620689655,
+    "HIGH": 0.003134796238244514,
+    "CRITICAL": 0.8495297805642633
+  },
+  "test_airtlab_hard_negatives(hug/highfive/...)": {
+    "LOW": 0.8983050847457628,
+    "MEDIUM": 0.06779661016949153,
+    "HIGH": 0.0,
+    "CRITICAL": 0.03389830508474576
+  },
+  "test_window_count": {
+    "normal": 147,
+    "fight": 319,
+    "hard_neg": 118
+  },
+  "risk_score_auc_fight_vs_normal_windows": 0.9345957818864223,
+  "indicator_fire_rate(>=0.5)": {
+    "rapid_approach": {
+      "normal": 0.0,
+      "fight": 0.0
+    },
+    "repeated_contact": {
+      "normal": 0.2108843537414966,
+      "fight": 0.07836990595611286
+    },
+    "intense_interaction": {
+      "normal": 0.0,
+      "fight": 0.0
+    },
+    "escalating_motion": {
+      "normal": 0.013605442176870748,
+      "fight": 0.018808777429467086
+    },
+    "sudden_aggressive": {
+      "normal": 0.006802721088435374,
+      "fight": 0.0
+    },
+    "chasing": {
+      "normal": 0.0,
+      "fight": 0.0
+    },
+    "fall_struggle": {
+      "normal": 0.0,
+      "fight": 0.0
+    }
+  },
+  "ucsd_test_crowd_windows(no fights)": {
+    "LOW": 0.9371584699453552,
+    "MEDIUM": 0.06284153005464481,
+    "HIGH": 0.0,
+    "CRITICAL": 0.0
+  },
+  "ucsd_mean_persons_per_frame": 10.06591510772705
+}
+2026-11-26 23:07:29,338 indicator thresholds from normal train windows: {"closing_speed": 12.774816513061523, "contact_iou": 0.15, "contact_dist": 0.6, "contact_frac": 0.9, "interact_flow": 0.3700592190027237, "motion_slope": 0.10902507088435621, "accel": 5.859891762733464, "aspect_rate": 0.34609705209732056, "run_speed": 1.6}
+2026-11-26 23:07:29,366 indicator evidence on validation: {"rapid_approach": {"fire_rate_fight_val": 0.006134969325153374, "fire_rate_normal_val": 0.009345794392523364, "weight": 0.05}, "repeated_contact": {"fire_rate_fight_val": 0.0, "fire_rate_normal_val": 0.12149532710280374, "weight": 0.05}, "intense_interaction": {"fire_rate_fight_val": 0.003067484662576687, "fire_rate_normal_val": 0.0, "weight": 0.3}, "escalating_motion": {"fire_rate_fight_val": 0.027607361963190184, "fire_rate_normal_val": 0.0, "weight": 0.25}, "sudden_aggressive": {"fire_rate_fight_val": 0.0, "fire_rate_normal_val": 0.0, "weight": 0.25}, "chasing": {"fire_rate_fight_val": 0.0, "fire_rate_normal_val": 0.0, "weight": 0.45}, "fall_struggle": {"fire_rate_fight_val": 0.0, "fire_rate_normal_val": 0.0, "weight": 0.35}}
+2026-11-26 23:07:29,679 scale 0.6 -> HIGH cut 71.9 MEDIUM cut 33.8 | val fight windows >= HIGH: 0.871
+2026-11-26 23:07:29,984 scale 0.8 -> HIGH cut 71.9 MEDIUM cut 35.5 | val fight windows >= HIGH: 0.877
+2026-11-26 23:07:30,304 scale 1.0 -> HIGH cut 71.9 MEDIUM cut 36.2 | val fight windows >= HIGH: 0.887
+2026-11-26 23:07:30,693 scale 1.2 -> HIGH cut 72.3 MEDIUM cut 38.3 | val fight windows >= HIGH: 0.890
+2026-11-26 23:07:31,584 {
+  "levels": {
+    "medium": 38.289303339696225,
+    "high": 72.30476466658415
+  },
+  "weights": {
+    "fight": 0.95,
+    "rapid_approach": 0.06,
+    "repeated_contact": 0.06,
+    "intense_interaction": 0.36,
+    "escalating_motion": 0.3,
+    "sudden_aggressive": 0.3,
+    "chasing": 0.54,
+    "fall_struggle": 0.42,
+    "anomaly": 0.36
+  },
+  "thresholds": {
+    "closing_speed": 12.774816513061523,
+    "contact_iou": 0.15,
+    "contact_dist": 0.6,
+    "contact_frac": 0.9,
+    "interact_flow": 0.3700592190027237,
+    "motion_slope": 0.10902507088435621,
+    "accel": 5.859891762733464,
+    "aspect_rate": 0.34609705209732056,
+    "run_speed": 1.6
+  },
+  "indicator_evidence_val": {
+    "rapid_approach": {
+      "fire_rate_fight_val": 0.006134969325153374,
+      "fire_rate_normal_val": 0.009345794392523364,
+      "weight": 0.05
+    },
+    "repeated_contact": {
+      "fire_rate_fight_val": 0.0,
+      "fire_rate_normal_val": 0.12149532710280374,
+      "weight": 0.05
+    },
+    "intense_interaction": {
+      "fire_rate_fight_val": 0.003067484662576687,
+      "fire_rate_normal_val": 0.0,
+      "weight": 0.3
+    },
+    "escalating_motion": {
+      "fire_rate_fight_val": 0.027607361963190184,
+      "fire_rate_normal_val": 0.0,
+      "weight": 0.25
+    },
+    "sudden_aggressive": {
+      "fire_rate_fight_val": 0.0,
+      "fire_rate_normal_val": 0.0,
+      "weight": 0.25
+    },
+    "chasing": {
+      "fire_rate_fight_val": 0.0,
+      "fire_rate_normal_val": 0.0,
+      "weight": 0.45
+    },
+    "fall_struggle": {
+      "fire_rate_fight_val": 0.0,
+      "fire_rate_normal_val": 0.0,
+      "weight": 0.35
+    }
+  },
+  "test_normal_windows": {
+    "LOW": 0.8843537414965986,
+    "MEDIUM": 0.061224489795918366,
+    "HIGH": 0.006802721088435374,
+    "CRITICAL": 0.047619047619047616
+  },
+  "test_fight_windows": {
+    "LOW": 0.11598746081504702,
+    "MEDIUM": 0.034482758620689655,
+    "HIGH": 0.0,
+    "CRITICAL": 0.8495297805642633
+  },
+  "test_airtlab_hard_negatives(hug/highfive/...)": {
+    "LOW": 0.9322033898305084,
+    "MEDIUM": 0.03389830508474576,
+    "HIGH": 0.0,
+    "CRITICAL": 0.03389830508474576
+  },
+  "test_window_count": {
+    "normal": 147,
+    "fight": 319,
+    "hard_neg": 118
+  },
+  "risk_score_auc_fight_vs_normal_windows": 0.9482651994967266,
+  "indicator_fire_rate(>=0.5)": {
+    "rapid_approach": {
+      "normal": 0.0,
+      "fight": 0.0
+    },
+    "repeated_contact": {
+      "normal": 0.2108843537414966,
+      "fight": 0.07836990595611286
+    },
+    "intense_interaction": {
+      "normal": 0.0,
+      "fight": 0.0
+    },
+    "escalating_motion": {
+      "normal": 0.013605442176870748,
+      "fight": 0.018808777429467086
+    },
+    "sudden_aggressive": {
+      "normal": 0.006802721088435374,
+      "fight": 0.0
+    },
+    "chasing": {
+      "normal": 0.0,
+      "fight": 0.0
+    },
+    "fall_struggle": {
+      "normal": 0.0,
+      "fight": 0.0
+    }
+  },
+  "ucsd_test_crowd_windows(no fights)": {
+    "LOW": 0.9480874316939891,
+    "MEDIUM": 0.05191256830601093,
+    "HIGH": 0.0,
+    "CRITICAL": 0.0
+  },
+  "ucsd_mean_persons_per_frame": 10.06591510772705
+}
+2026-11-26 23:07:38,170 {
+  "mode": "SMOKE TEST on UCSD Ped2 anomaly onsets (pipeline verification only \u2013 not fights)",
+  "horizon_s": 4.0,
+  "gap_s": 0.5,
+  "train_windows": 362,
+  "test_windows": 143,
+  "test_positive_windows": 2,
+  "metrics": {
+    "n": 143,
+    "positives": 2,
+    "threshold": 0.5,
+    "accuracy": 0.7482517482517482,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "fpr": 0.24113475177304963,
+    "fnr": 1.0,
+    "confusion_matrix": [
+      [
+        107,
+        34
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "roc_auc": 0.3404255319148936,
+    "pr_auc": 0.015522691352449762
+  },
+  "events_in_test": 1,
+  "events_warned_before_onset": 0,
+  "lead_time_s": {
+    "mean": null,
+    "max": null
+  },
+  "top_coefficients": [
+    [
+      "global_motion__mean",
+      0.746884286403656
+    ],
+    [
+      "flow_orient_entropy__max",
+      -0.471966952085495
+    ],
+    [
+      "flow_std_in_persons__mean",
+      -0.4635452330112457
+    ],
+    [
+      "interact_flow__std",
+      0.43086978793144226
+    ],
+    [
+      "flow_moving_frac__std",
+      0.36892715096473694
+    ],
+    [
+      "interact_orient_entropy__mean",
+      -0.3496519923210144
+    ],
+    [
+      "flow_p90__mean",
+      0.33835726976394653
+    ],
+    [
+      "max_pair_iou__max",
+      0.3197861313819885
+    ],
+    [
+      "n_close_pairs__std",
+      0.3193564713001251
+    ],
+    [
+      "speed_mean__max",
+      -0.3081268072128296
+    ]
+  ]
+}

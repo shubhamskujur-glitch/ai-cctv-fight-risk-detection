@@ -1,0 +1,218 @@
+{
+  "demo_room_interactions_then_fight.mp4": {
+    "ground_truth": [
+      {
+        "source": "datasets/raw/airtlab/violence-detection-dataset/non-violent/cam1/7.mp4",
+        "start": 0,
+        "end": 3.7,
+        "label": "non_fight"
+      },
+      {
+        "source": "datasets/raw/airtlab/violence-detection-dataset/non-violent/cam1/18.mp4",
+        "start": 3.7,
+        "end": 10.1,
+        "label": "non_fight"
+      },
+      {
+        "source": "datasets/raw/airtlab/violence-detection-dataset/non-violent/cam1/26.mp4",
+        "start": 10.1,
+        "end": 17.567,
+        "label": "non_fight"
+      },
+      {
+        "source": "datasets/raw/airtlab/violence-detection-dataset/violent/cam1/7.mp4",
+        "start": 17.567,
+        "end": 22.167,
+        "label": "fight"
+      },
+      {
+        "source": "datasets/raw/airtlab/violence-detection-dataset/violent/cam1/13.mp4",
+        "start": 22.167,
+        "end": 28.133,
+        "label": "fight"
+      },
+      {
+        "source": "datasets/raw/airtlab/violence-detection-dataset/non-violent/cam1/27.mp4",
+        "start": 28.133,
+        "end": 32.5,
+        "label": "non_fight"
+      }
+    ],
+    "events": [
+      {
+        "event": "Fight detected",
+        "start_s": 1.21,
+        "end_s": 4.71,
+        "risk_level": "CRITICAL",
+        "confidence": 0.8884
+      },
+      {
+        "event": "Anomalous movement",
+        "start_s": 9.69,
+        "end_s": 10.71,
+        "risk_level": "MEDIUM",
+        "confidence": 1.0
+      },
+      {
+        "event": "Anomalous movement",
+        "start_s": 16.69,
+        "end_s": 18.71,
+        "risk_level": "MEDIUM",
+        "confidence": 1.0
+      },
+      {
+        "event": "Possible escalation",
+        "start_s": 21.21,
+        "end_s": 23.71,
+        "risk_level": "HIGH",
+        "confidence": 0.767
+      },
+      {
+        "event": "Fight detected",
+        "start_s": 23.69,
+        "end_s": 29.19,
+        "risk_level": "CRITICAL",
+        "confidence": 0.9932
+      },
+      {
+        "event": "Suspicious interaction",
+        "start_s": 29.69,
+        "end_s": 30.71,
+        "risk_level": "MEDIUM",
+        "confidence": 0.414
+      }
+    ],
+    "summary": {
+      "fight_segments": 1,
+      "fight_segments_detected_CRITICAL": 1,
+      "fight_segments_with_HIGH_or_CRITICAL": 1,
+      "non_fight_segments": 4,
+      "false_CRITICAL_events": 1,
+      "false_HIGH_events_away_from_fights": 0,
+      "mean_abs_start_error_s(CRITICAL)": 6.123000000000001,
+      "fights_with_any_event(>=MEDIUM)": 1,
+      "mean_latency_first_event_s": 0.0,
+      "processing_time_s": 22.2,
+      "video_duration_s": 32.52
+    }
+  },
+  "demo_cctv_mixed_clips.mp4": {
+    "ground_truth": [
+      {
+        "source": "datasets/raw/scfd/noFight/nofi004.mp4",
+        "start": 0,
+        "end": 2.0,
+        "label": "non_fight"
+      },
+      {
+        "source": "datasets/raw/scfd/noFight/nofi005.mp4",
+        "start": 2.0,
+        "end": 4.0,
+        "label": "non_fight"
+      },
+      {
+        "source": "datasets/raw/scfd/noFight/nofi009.mp4",
+        "start": 4.0,
+        "end": 6.002,
+        "label": "non_fight"
+      },
+      {
+        "source": "datasets/raw/scfd/fight/fi015.mp4",
+        "start": 6.002,
+        "end": 8.202,
+        "label": "fight"
+      },
+      {
+        "source": "datasets/raw/scfd/fight/fi016.mp4",
+        "start": 8.202,
+        "end": 10.402,
+        "label": "fight"
+      },
+      {
+        "source": "datasets/raw/scfd/noFight/nofi016.mp4",
+        "start": 10.402,
+        "end": 12.602,
+        "label": "non_fight"
+      },
+      {
+        "source": "datasets/raw/scfd/noFight/nofi017.mp4",
+        "start": 12.602,
+        "end": 14.702,
+        "label": "non_fight"
+      },
+      {
+        "source": "datasets/raw/scfd/fight/fi017.mp4",
+        "start": 14.702,
+        "end": 16.902,
+        "label": "fight"
+      },
+      {
+        "source": "datasets/raw/scfd/noFight/nofi023.mp4",
+        "start": 16.902,
+        "end": 19.004,
+        "label": "non_fight"
+      }
+    ],
+    "events": [
+      {
+        "event": "Anomalous movement",
+        "start_s": 7.21,
+        "end_s": 11.19,
+        "risk_level": "MEDIUM",
+        "confidence": 0.9961
+      },
+      {
+        "event": "Suspicious interaction",
+        "start_s": 12.21,
+        "end_s": 14.19,
+        "risk_level": "MEDIUM",
+        "confidence": 0.59
+      },
+      {
+        "event": "Fight detected",
+        "start_s": 14.21,
+        "end_s": 16.19,
+        "risk_level": "CRITICAL",
+        "confidence": 0.9035
+      }
+    ],
+    "summary": {
+      "fight_segments": 2,
+      "fight_segments_detected_CRITICAL": 1,
+      "fight_segments_with_HIGH_or_CRITICAL": 1,
+      "non_fight_segments": 6,
+      "false_CRITICAL_events": 0,
+      "false_HIGH_events_away_from_fights": 0,
+      "mean_abs_start_error_s(CRITICAL)": 0.4919999999999991,
+      "fights_with_any_event(>=MEDIUM)": 2,
+      "mean_latency_first_event_s": 0.6040000000000001,
+      "processing_time_s": 9.7,
+      "video_duration_s": 19.04
+    }
+  },
+  "demo_crowd_walkway_ucsd_test004.mp4": {
+    "ground_truth": [
+      {
+        "source": "datasets/raw/ucsd_ped2/UCSD_Anomaly_Dataset.v1p2/UCSDped2/Test/Test004",
+        "start": 0,
+        "end": 18.0,
+        "label": "non_fight",
+        "note": "normal pedestrian crowd; UCSD anomaly (cart/bike) frames 31-180"
+      }
+    ],
+    "events": [],
+    "summary": {
+      "fight_segments": 0,
+      "fight_segments_detected_CRITICAL": 0,
+      "fight_segments_with_HIGH_or_CRITICAL": 0,
+      "non_fight_segments": 1,
+      "false_CRITICAL_events": 0,
+      "false_HIGH_events_away_from_fights": 0,
+      "mean_abs_start_error_s(CRITICAL)": null,
+      "fights_with_any_event(>=MEDIUM)": 0,
+      "mean_latency_first_event_s": null,
+      "processing_time_s": 8.7,
+      "video_duration_s": 18.0
+    }
+  }
+}

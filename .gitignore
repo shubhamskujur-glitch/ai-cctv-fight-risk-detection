@@ -1,0 +1,24 @@
+# Python / environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+
+# Secrets (passwords, e-mail and Telegram settings) - never upload
+.env
+
+# Large or private data (download with training/download_datasets.py)
+datasets/raw/
+datasets/processed/features/
+
+# Runtime output of the dashboard
+outputs/uploads/
+outputs/annotated_videos/
+outputs/event_reports/
+outputs/alert_clips/
+outputs/surveillance.db
+
+# Build tools / checkpoints
+frontend/node_modules/
+models/fight_detection/checkpoints/

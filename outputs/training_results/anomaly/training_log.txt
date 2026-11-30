@@ -1,0 +1,10 @@
+2026-11-26 23:06:33,584 A mahalanobis        frame ROC-AUC 0.784 PR-AUC 0.938 (thr@99% normal-val: rec 0.071 fpr 0.000)
+2026-11-26 23:06:34,643 A knn                frame ROC-AUC 0.718 PR-AUC 0.914 (thr@99% normal-val: rec 0.093 fpr 0.000)
+2026-11-26 23:06:34,792 A pca                frame ROC-AUC 0.725 PR-AUC 0.917 (thr@99% normal-val: rec 0.085 fpr 0.000)
+2026-11-26 23:06:35,120 A mahalanobis+grid   frame ROC-AUC 0.824 PR-AUC 0.952 (thr@99% normal-val: rec 0.081 fpr 0.000)
+2026-11-26 23:06:36,037 A knn+grid           frame ROC-AUC 0.812 PR-AUC 0.949 (thr@99% normal-val: rec 0.190 fpr 0.000)
+2026-11-26 23:06:36,170 A pca+grid           frame ROC-AUC 0.816 PR-AUC 0.950 (thr@99% normal-val: rec 0.118 fpr 0.000)
+2026-11-26 23:06:37,329 B mahalanobis  val-sel AUC 0.744 | test fight-vs-normal AUC 0.682 | Ped2 cross-scene AUC 0.576 | FAR@p99 0.034
+2026-11-26 23:06:38,142 B knn          val-sel AUC 0.753 | test fight-vs-normal AUC 0.671 | Ped2 cross-scene AUC 0.546 | FAR@p99 0.041
+2026-11-26 23:06:38,473 B pca          val-sel AUC 0.752 | test fight-vs-normal AUC 0.621 | Ped2 cross-scene AUC 0.543 | FAR@p99 0.014
+2026-11-26 23:06:38,869 selected generic anomaly model: knn

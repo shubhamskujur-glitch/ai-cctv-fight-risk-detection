@@ -1,0 +1,105 @@
+{
+ "demo_room_interactions_then_fight.mp4": [
+  {
+   "source": "datasets/raw/airtlab/violence-detection-dataset/non-violent/cam1/7.mp4",
+   "start": 0,
+   "end": 3.7,
+   "label": "non_fight"
+  },
+  {
+   "source": "datasets/raw/airtlab/violence-detection-dataset/non-violent/cam1/18.mp4",
+   "start": 3.7,
+   "end": 10.1,
+   "label": "non_fight"
+  },
+  {
+   "source": "datasets/raw/airtlab/violence-detection-dataset/non-violent/cam1/26.mp4",
+   "start": 10.1,
+   "end": 17.567,
+   "label": "non_fight"
+  },
+  {
+   "source": "datasets/raw/airtlab/violence-detection-dataset/violent/cam1/7.mp4",
+   "start": 17.567,
+   "end": 22.167,
+   "label": "fight"
+  },
+  {
+   "source": "datasets/raw/airtlab/violence-detection-dataset/violent/cam1/13.mp4",
+   "start": 22.167,
+   "end": 28.133,
+   "label": "fight"
+  },
+  {
+   "source": "datasets/raw/airtlab/violence-detection-dataset/non-violent/cam1/27.mp4",
+   "start": 28.133,
+   "end": 32.5,
+   "label": "non_fight"
+  }
+ ],
+ "demo_cctv_mixed_clips.mp4": [
+  {
+   "source": "datasets/raw/scfd/noFight/nofi004.mp4",
+   "start": 0,
+   "end": 2.0,
+   "label": "non_fight"
+  },
+  {
+   "source": "datasets/raw/scfd/noFight/nofi005.mp4",
+   "start": 2.0,
+   "end": 4.0,
+   "label": "non_fight"
+  },
+  {
+   "source": "datasets/raw/scfd/noFight/nofi009.mp4",
+   "start": 4.0,
+   "end": 6.002,
+   "label": "non_fight"
+  },
+  {
+   "source": "datasets/raw/scfd/fight/fi015.mp4",
+   "start": 6.002,
+   "end": 8.202,
+   "label": "fight"
+  },
+  {
+   "source": "datasets/raw/scfd/fight/fi016.mp4",
+   "start": 8.202,
+   "end": 10.402,
+   "label": "fight"
+  },
+  {
+   "source": "datasets/raw/scfd/noFight/nofi016.mp4",
+   "start": 10.402,
+   "end": 12.602,
+   "label": "non_fight"
+  },
+  {
+   "source": "datasets/raw/scfd/noFight/nofi017.mp4",
+   "start": 12.602,
+   "end": 14.702,
+   "label": "non_fight"
+  },
+  {
+   "source": "datasets/raw/scfd/fight/fi017.mp4",
+   "start": 14.702,
+   "end": 16.902,
+   "label": "fight"
+  },
+  {
+   "source": "datasets/raw/scfd/noFight/nofi023.mp4",
+   "start": 16.902,
+   "end": 19.004,
+   "label": "non_fight"
+  }
+ ],
+ "demo_crowd_walkway_ucsd_test004.mp4": [
+  {
+   "source": "datasets/raw/ucsd_ped2/UCSD_Anomaly_Dataset.v1p2/UCSDped2/Test/Test004",
+   "start": 0,
+   "end": 18.0,
+   "label": "non_fight",
+   "note": "normal pedestrian crowd; UCSD anomaly (cart/bike) frames 31-180"
+  }
+ ]
+}

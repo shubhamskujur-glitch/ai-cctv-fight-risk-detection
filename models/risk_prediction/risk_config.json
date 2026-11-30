@@ -1,0 +1,36 @@
+{
+  "thr": {
+    "closing_speed": 12.774816513061523,
+    "contact_iou": 0.15,
+    "contact_dist": 0.6,
+    "contact_frac": 0.9,
+    "interact_flow": 0.3700592190027237,
+    "motion_slope": 0.10902507088435621,
+    "accel": 5.859891762733464,
+    "aspect_rate": 0.34609705209732056,
+    "run_speed": 1.6
+  },
+  "w": {
+    "fight": 0.95,
+    "rapid_approach": 0.06,
+    "repeated_contact": 0.06,
+    "intense_interaction": 0.36,
+    "escalating_motion": 0.3,
+    "sudden_aggressive": 0.3,
+    "chasing": 0.54,
+    "fall_struggle": 0.42,
+    "anomaly": 0.36
+  },
+  "levels": {
+    "medium": 38.289303339696225,
+    "high": 72.30476466658415
+  },
+  "ema": 0.5,
+  "meta": {
+    "mode": "calibrated_indicator_fusion",
+    "validated_pre_fight_probability": false,
+    "weight_scale": 1.2,
+    "created": "2026-11-26 23:07:30",
+    "note": "Thresholds from normal training windows; cut-offs tuned on validation. Not a probability of a future fight (no pre-event annotations available)."
+  }
+}

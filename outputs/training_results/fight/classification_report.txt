@@ -1,0 +1,32 @@
+Selected model: mlp_fusion
+Threshold (F1-optimal on val): 0.6119
+
+TEST – clip level
+              precision    recall  f1-score   support
+
+   non_fight      0.785     0.927     0.850        55
+       fight      0.905     0.731     0.809        52
+
+    accuracy                          0.832       107
+   macro avg      0.845     0.829     0.829       107
+weighted avg      0.843     0.832     0.830       107
+
+TEST – clip level, high-recall threshold 0.4994
+              precision    recall  f1-score   support
+
+   non_fight      0.806     0.909     0.855        55
+       fight      0.889     0.769     0.825        52
+
+    accuracy                          0.841       107
+   macro avg      0.848     0.839     0.840       107
+weighted avg      0.847     0.841     0.840       107
+
+TEST – window level (2 s windows)
+              precision    recall  f1-score   support
+
+   non_fight      0.913     0.986     0.948       513
+       fight      0.975     0.850     0.908       319
+
+    accuracy                          0.934       832
+   macro avg      0.944     0.918     0.928       832
+weighted avg      0.937     0.934     0.933       832

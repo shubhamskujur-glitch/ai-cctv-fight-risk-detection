@@ -1,0 +1,79 @@
+{
+  "mode": "SMOKE TEST on UCSD Ped2 anomaly onsets (pipeline verification only \u2013 not fights)",
+  "horizon_s": 4.0,
+  "gap_s": 0.5,
+  "train_windows": 362,
+  "test_windows": 143,
+  "test_positive_windows": 2,
+  "metrics": {
+    "n": 143,
+    "positives": 2,
+    "threshold": 0.5,
+    "accuracy": 0.7482517482517482,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "fpr": 0.24113475177304963,
+    "fnr": 1.0,
+    "confusion_matrix": [
+      [
+        107,
+        34
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "roc_auc": 0.3404255319148936,
+    "pr_auc": 0.015522691352449762
+  },
+  "events_in_test": 1,
+  "events_warned_before_onset": 0,
+  "lead_time_s": {
+    "mean": null,
+    "max": null
+  },
+  "top_coefficients": [
+    [
+      "global_motion__mean",
+      0.746884286403656
+    ],
+    [
+      "flow_orient_entropy__max",
+      -0.471966952085495
+    ],
+    [
+      "flow_std_in_persons__mean",
+      -0.4635452330112457
+    ],
+    [
+      "interact_flow__std",
+      0.43086978793144226
+    ],
+    [
+      "flow_moving_frac__std",
+      0.36892715096473694
+    ],
+    [
+      "interact_orient_entropy__mean",
+      -0.3496519923210144
+    ],
+    [
+      "flow_p90__mean",
+      0.33835726976394653
+    ],
+    [
+      "max_pair_iou__max",
+      0.3197861313819885
+    ],
+    [
+      "n_close_pairs__std",
+      0.3193564713001251
+    ],
+    [
+      "speed_mean__max",
+      -0.3081268072128296
+    ]
+  ]
+}

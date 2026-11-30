@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Mono", Consolas, ui-monospace, monospace;
+  --color-ink-950: #0a0e14;
+  --color-ink-900: #0f141c;
+  --color-ink-850: #131a24;
+  --color-ink-800: #18212d;
+  --color-ink-700: #243041;
+  --color-ink-600: #334155;
+  --color-signal: #22d3ee;
+  --color-crit: #ef4444;
+  --color-high: #f97316;
+  --color-med: #eab308;
+  --color-low: #22c55e;
+}
+
+html, body, #root { height: 100%; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #243041; border-radius: 6px; }
+.scan { background-image: repeating-linear-gradient(0deg, rgba(255,255,255,.015) 0 1px, transparent 1px 3px); }
+@keyframes pulse-ring { 0% { box-shadow: 0 0 0 0 rgba(239,68,68,.55) } 100% { box-shadow: 0 0 0 10px rgba(239,68,68,0) } }
+.pulse-crit { animation: pulse-ring 1.4s infinite; }

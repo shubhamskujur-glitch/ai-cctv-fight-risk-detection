@@ -1,0 +1,38 @@
+{
+  "removed": [],
+  "fight_detection": {
+    "clips": 650,
+    "groups": 249,
+    "by_dataset_split_label": {
+      "airtlab/test/fight": 32,
+      "airtlab/test/non_fight": 14,
+      "airtlab/train/fight": 164,
+      "airtlab/train/non_fight": 78,
+      "airtlab/val/fight": 34,
+      "airtlab/val/non_fight": 28,
+      "scfd/test/fight": 20,
+      "scfd/test/non_fight": 29,
+      "scfd/train/fight": 106,
+      "scfd/train/non_fight": 110,
+      "scfd/val/fight": 24,
+      "scfd/val/non_fight": 11
+    },
+    "class_balance": {
+      "fight": 380,
+      "non_fight": 270
+    },
+    "duration_s": {
+      "mean": 4.026649230769231
+    }
+  },
+  "crowd_anomaly": {
+    "clips": 28,
+    "by_split": {
+      "train": 13,
+      "val": 3,
+      "test": 12
+    },
+    "test_anomalous_frames": 1648,
+    "test_frames": 2010
+  }
+}

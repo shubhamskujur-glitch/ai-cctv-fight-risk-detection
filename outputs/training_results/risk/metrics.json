@@ -1,0 +1,126 @@
+{
+  "levels": {
+    "medium": 38.289303339696225,
+    "high": 72.30476466658415
+  },
+  "weights": {
+    "fight": 0.95,
+    "rapid_approach": 0.06,
+    "repeated_contact": 0.06,
+    "intense_interaction": 0.36,
+    "escalating_motion": 0.3,
+    "sudden_aggressive": 0.3,
+    "chasing": 0.54,
+    "fall_struggle": 0.42,
+    "anomaly": 0.36
+  },
+  "thresholds": {
+    "closing_speed": 12.774816513061523,
+    "contact_iou": 0.15,
+    "contact_dist": 0.6,
+    "contact_frac": 0.9,
+    "interact_flow": 0.3700592190027237,
+    "motion_slope": 0.10902507088435621,
+    "accel": 5.859891762733464,
+    "aspect_rate": 0.34609705209732056,
+    "run_speed": 1.6
+  },
+  "indicator_evidence_val": {
+    "rapid_approach": {
+      "fire_rate_fight_val": 0.006134969325153374,
+      "fire_rate_normal_val": 0.009345794392523364,
+      "weight": 0.05
+    },
+    "repeated_contact": {
+      "fire_rate_fight_val": 0.0,
+      "fire_rate_normal_val": 0.12149532710280374,
+      "weight": 0.05
+    },
+    "intense_interaction": {
+      "fire_rate_fight_val": 0.003067484662576687,
+      "fire_rate_normal_val": 0.0,
+      "weight": 0.3
+    },
+    "escalating_motion": {
+      "fire_rate_fight_val": 0.027607361963190184,
+      "fire_rate_normal_val": 0.0,
+      "weight": 0.25
+    },
+    "sudden_aggressive": {
+      "fire_rate_fight_val": 0.0,
+      "fire_rate_normal_val": 0.0,
+      "weight": 0.25
+    },
+    "chasing": {
+      "fire_rate_fight_val": 0.0,
+      "fire_rate_normal_val": 0.0,
+      "weight": 0.45
+    },
+    "fall_struggle": {
+      "fire_rate_fight_val": 0.0,
+      "fire_rate_normal_val": 0.0,
+      "weight": 0.35
+    }
+  },
+  "test_normal_windows": {
+    "LOW": 0.8843537414965986,
+    "MEDIUM": 0.061224489795918366,
+    "HIGH": 0.006802721088435374,
+    "CRITICAL": 0.047619047619047616
+  },
+  "test_fight_windows": {
+    "LOW": 0.11598746081504702,
+    "MEDIUM": 0.034482758620689655,
+    "HIGH": 0.0,
+    "CRITICAL": 0.8495297805642633
+  },
+  "test_airtlab_hard_negatives(hug/highfive/...)": {
+    "LOW": 0.9322033898305084,
+    "MEDIUM": 0.03389830508474576,
+    "HIGH": 0.0,
+    "CRITICAL": 0.03389830508474576
+  },
+  "test_window_count": {
+    "normal": 147,
+    "fight": 319,
+    "hard_neg": 118
+  },
+  "risk_score_auc_fight_vs_normal_windows": 0.9482651994967266,
+  "indicator_fire_rate(>=0.5)": {
+    "rapid_approach": {
+      "normal": 0.0,
+      "fight": 0.0
+    },
+    "repeated_contact": {
+      "normal": 0.2108843537414966,
+      "fight": 0.07836990595611286
+    },
+    "intense_interaction": {
+      "normal": 0.0,
+      "fight": 0.0
+    },
+    "escalating_motion": {
+      "normal": 0.013605442176870748,
+      "fight": 0.018808777429467086
+    },
+    "sudden_aggressive": {
+      "normal": 0.006802721088435374,
+      "fight": 0.0
+    },
+    "chasing": {
+      "normal": 0.0,
+      "fight": 0.0
+    },
+    "fall_struggle": {
+      "normal": 0.0,
+      "fight": 0.0
+    }
+  },
+  "ucsd_test_crowd_windows(no fights)": {
+    "LOW": 0.9480874316939891,
+    "MEDIUM": 0.05191256830601093,
+    "HIGH": 0.0,
+    "CRITICAL": 0.0
+  },
+  "ucsd_mean_persons_per_frame": 10.06591510772705
+}

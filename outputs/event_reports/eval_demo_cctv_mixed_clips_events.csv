@@ -1,0 +1,4 @@
+id,event,start,end,duration_s,confidence,risk_level,max_fight_prob,max_risk_score,max_anomaly_pct,tracking_ids,observed_behaviour,recommended_action
+1,Anomalous movement,00:00:07,00:00:11,3.98,0.9961,MEDIUM,0.683,69.3,0.9961,,Unusual movement pattern for this scene; Fight-like motion pattern (classifier),Monitor this camera; review if the pattern continues.
+2,Suspicious interaction,00:00:12,00:00:14,1.98,0.59,MEDIUM,0.7082,59.0,1.0,,Unusual movement pattern for this scene; Fight-like motion pattern (classifier),Monitor this camera; review if the pattern continues.
+3,Fight detected,00:00:14,00:00:16,1.98,0.9035,CRITICAL,0.9035,82.2,0.9614,,Fight-like motion pattern (classifier),Physical confrontation detected – security operator should review live footage immediately and dispatch personnel if confirmed.

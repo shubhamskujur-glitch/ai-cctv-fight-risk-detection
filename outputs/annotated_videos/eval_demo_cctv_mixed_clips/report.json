@@ -1,0 +1,992 @@
+{
+  "summary": {
+    "job_id": "eval_demo_cctv_mixed_clips",
+    "camera_id": "EVAL",
+    "video": "demo_cctv_mixed_clips.mp4",
+    "meta": {
+      "fps": 25.0,
+      "frames": 476,
+      "width": 640,
+      "height": 360,
+      "duration": 19.04
+    },
+    "analysed_windows": 26,
+    "processing_time_s": 9.7,
+    "max_persons": 2,
+    "unique_tracks": 10,
+    "max_fight_prob": 0.9035,
+    "max_risk_score": 82.2,
+    "events_by_level": {
+      "LOW": 0,
+      "MEDIUM": 2,
+      "HIGH": 0,
+      "CRITICAL": 1
+    },
+    "models": {
+      "fight_model": "mlp_fusion",
+      "fight_threshold": 0.6118822851138194,
+      "fight_test_metrics": {
+        "n": 107,
+        "positives": 52,
+        "threshold": 0.6118822851138194,
+        "accuracy": 0.8317757009345794,
+        "precision": 0.9047619047619048,
+        "recall": 0.7307692307692307,
+        "f1": 0.8085106382978723,
+        "fpr": 0.07272727272727272,
+        "fnr": 0.2692307692307692,
+        "confusion_matrix": [
+          [
+            51,
+            4
+          ],
+          [
+            14,
+            38
+          ]
+        ],
+        "roc_auc": 0.9048951048951048,
+        "pr_auc": 0.8624726095795996
+      },
+      "anomaly_model": "generic_knn",
+      "detector": "nanodet",
+      "risk_mode": "calibrated_indicator_fusion",
+      "risk_levels": {
+        "medium": 38.289303339696225,
+        "high": 72.30476466658415
+      }
+    },
+    "disclaimer": "Automated, advisory output. A human operator must review footage before any action. Risk scores describe observed movement patterns, not intentions."
+  },
+  "events": [
+    {
+      "event": "Anomalous movement",
+      "risk_level": "MEDIUM",
+      "start_s": 7.21,
+      "end_s": 11.19,
+      "start": "00:00:07",
+      "end": "00:00:11",
+      "duration_s": 3.98,
+      "confidence": 0.9961,
+      "max_fight_prob": 0.683,
+      "max_risk_score": 69.3,
+      "max_anomaly_pct": 0.9961,
+      "tracking_ids": [],
+      "observed_behaviour": [
+        "Unusual movement pattern for this scene",
+        "Fight-like motion pattern (classifier)"
+      ],
+      "recommended_action": "Monitor this camera; review if the pattern continues.",
+      "peak_time_s": 9.94,
+      "windows": 8,
+      "id": 1,
+      "thumbnail": "event_1.jpg"
+    },
+    {
+      "event": "Suspicious interaction",
+      "risk_level": "MEDIUM",
+      "start_s": 12.21,
+      "end_s": 14.19,
+      "start": "00:00:12",
+      "end": "00:00:14",
+      "duration_s": 1.98,
+      "confidence": 0.59,
+      "max_fight_prob": 0.7082,
+      "max_risk_score": 59.0,
+      "max_anomaly_pct": 1.0,
+      "tracking_ids": [],
+      "observed_behaviour": [
+        "Unusual movement pattern for this scene",
+        "Fight-like motion pattern (classifier)"
+      ],
+      "recommended_action": "Monitor this camera; review if the pattern continues.",
+      "peak_time_s": 13.94,
+      "windows": 4,
+      "id": 2,
+      "thumbnail": "event_2.jpg"
+    },
+    {
+      "event": "Fight detected",
+      "risk_level": "CRITICAL",
+      "start_s": 14.21,
+      "end_s": 16.19,
+      "start": "00:00:14",
+      "end": "00:00:16",
+      "duration_s": 1.98,
+      "confidence": 0.9035,
+      "max_fight_prob": 0.9035,
+      "max_risk_score": 82.2,
+      "max_anomaly_pct": 0.9614,
+      "tracking_ids": [],
+      "observed_behaviour": [
+        "Fight-like motion pattern (classifier)"
+      ],
+      "recommended_action": "Physical confrontation detected \u2013 security operator should review live footage immediately and dispatch personnel if confirmed.",
+      "peak_time_s": 15.46,
+      "windows": 4,
+      "id": 3,
+      "thumbnail": "event_3.jpg"
+    }
+  ],
+  "timeline": [
+    {
+      "t_start": 0.0,
+      "t_end": 1.88,
+      "fight_prob": 0.7715,
+      "fight_detected": false,
+      "anomaly_pct": 0.0193,
+      "risk_score": 73.3,
+      "risk_level": "HIGH",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Fight-like motion pattern (classifier)"
+      ],
+      "recommended_action": "Request security personnel to review the footage.",
+      "n_persons": 0,
+      "track_ids": [],
+      "involved_ids": [],
+      "max_speed": 0.0,
+      "motion_intensity": 0.0,
+      "states": {}
+    },
+    {
+      "t_start": 2.0,
+      "t_end": 3.88,
+      "fight_prob": 0.0213,
+      "fight_detected": false,
+      "anomaly_pct": 0.2394,
+      "risk_score": 37.7,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 0,
+      "track_ids": [],
+      "involved_ids": [],
+      "max_speed": 0.0,
+      "motion_intensity": 0.0,
+      "states": {}
+    },
+    {
+      "t_start": 4.0,
+      "t_end": 5.88,
+      "fight_prob": 0.0677,
+      "fight_detected": false,
+      "anomaly_pct": 0.7568,
+      "risk_score": 22.0,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 1,
+      "track_ids": [
+        1
+      ],
+      "involved_ids": [],
+      "max_speed": 0.665,
+      "motion_intensity": 0.1202,
+      "states": {
+        "1": "standing"
+      }
+    },
+    {
+      "t_start": 4.52,
+      "t_end": 6.4,
+      "fight_prob": 0.278,
+      "fight_detected": false,
+      "anomaly_pct": 1.0,
+      "risk_score": 37.5,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Unusual movement pattern for this scene"
+      ],
+      "recommended_action": "No action required.",
+      "n_persons": 2,
+      "track_ids": [
+        1,
+        2,
+        3
+      ],
+      "involved_ids": [],
+      "max_speed": 0.665,
+      "motion_intensity": 0.1532,
+      "states": {
+        "2": "standing",
+        "3": "walking"
+      }
+    },
+    {
+      "t_start": 5.0,
+      "t_end": 6.88,
+      "fight_prob": 0.0419,
+      "fight_detected": false,
+      "anomaly_pct": 1.0,
+      "risk_score": 38.0,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Unusual movement pattern for this scene"
+      ],
+      "recommended_action": "No action required.",
+      "n_persons": 1,
+      "track_ids": [
+        1,
+        2,
+        3
+      ],
+      "involved_ids": [],
+      "max_speed": 0.98,
+      "motion_intensity": 0.1461,
+      "states": {
+        "2": "walking"
+      }
+    },
+    {
+      "t_start": 5.52,
+      "t_end": 7.4,
+      "fight_prob": 0.0202,
+      "fight_detected": false,
+      "anomaly_pct": 1.0,
+      "risk_score": 37.6,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Unusual movement pattern for this scene"
+      ],
+      "recommended_action": "No action required.",
+      "n_persons": 0,
+      "track_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "involved_ids": [],
+      "max_speed": 0.98,
+      "motion_intensity": 0.1396,
+      "states": {}
+    },
+    {
+      "t_start": 6.0,
+      "t_end": 7.88,
+      "fight_prob": 0.0229,
+      "fight_detected": false,
+      "anomaly_pct": 1.0,
+      "risk_score": 37.5,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Unusual movement pattern for this scene"
+      ],
+      "recommended_action": "No action required.",
+      "n_persons": 2,
+      "track_ids": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "involved_ids": [
+        5,
+        6
+      ],
+      "max_speed": 0.98,
+      "motion_intensity": 0.1862,
+      "states": {
+        "5": "walking",
+        "6": "standing"
+      }
+    },
+    {
+      "t_start": 6.52,
+      "t_end": 8.4,
+      "fight_prob": 0.1939,
+      "fight_detected": false,
+      "anomaly_pct": 0.9923,
+      "risk_score": 41.5,
+      "risk_level": "MEDIUM",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Unusual movement pattern for this scene"
+      ],
+      "recommended_action": "Monitor this camera; review if the pattern continues.",
+      "n_persons": 0,
+      "track_ids": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "involved_ids": [],
+      "max_speed": 0.98,
+      "motion_intensity": 0.1376,
+      "states": {}
+    },
+    {
+      "t_start": 7.0,
+      "t_end": 8.88,
+      "fight_prob": 0.2303,
+      "fight_detected": false,
+      "anomaly_pct": 0.9884,
+      "risk_score": 44.1,
+      "risk_level": "MEDIUM",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "Monitor this camera; review if the pattern continues.",
+      "n_persons": 1,
+      "track_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "involved_ids": [],
+      "max_speed": 0.519,
+      "motion_intensity": 0.1024,
+      "states": {
+        "7": "standing"
+      }
+    },
+    {
+      "t_start": 7.52,
+      "t_end": 9.4,
+      "fight_prob": 0.4097,
+      "fight_detected": false,
+      "anomaly_pct": 0.9884,
+      "risk_score": 51.2,
+      "risk_level": "MEDIUM",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "Monitor this camera; review if the pattern continues.",
+      "n_persons": 1,
+      "track_ids": [
+        5,
+        6,
+        7
+      ],
+      "involved_ids": [],
+      "max_speed": 0.519,
+      "motion_intensity": 0.1314,
+      "states": {
+        "7": "standing"
+      }
+    },
+    {
+      "t_start": 8.0,
+      "t_end": 9.88,
+      "fight_prob": 0.5006,
+      "fight_detected": false,
+      "anomaly_pct": 0.9884,
+      "risk_score": 57.7,
+      "risk_level": "MEDIUM",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Fight-like motion pattern (classifier)"
+      ],
+      "recommended_action": "Monitor this camera; review if the pattern continues.",
+      "n_persons": 0,
+      "track_ids": [
+        7
+      ],
+      "involved_ids": [],
+      "max_speed": 0.5,
+      "motion_intensity": 0.0958,
+      "states": {}
+    },
+    {
+      "t_start": 8.52,
+      "t_end": 10.4,
+      "fight_prob": 0.683,
+      "fight_detected": false,
+      "anomaly_pct": 0.9923,
+      "risk_score": 67.2,
+      "risk_level": "MEDIUM",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Fight-like motion pattern (classifier)",
+        "Unusual movement pattern for this scene"
+      ],
+      "recommended_action": "Monitor this camera; review if the pattern continues.",
+      "n_persons": 1,
+      "track_ids": [
+        7
+      ],
+      "involved_ids": [],
+      "max_speed": 0.5,
+      "motion_intensity": 0.1881,
+      "states": {
+        "7": "standing"
+      }
+    },
+    {
+      "t_start": 9.0,
+      "t_end": 10.88,
+      "fight_prob": 0.6013,
+      "fight_detected": false,
+      "anomaly_pct": 0.9923,
+      "risk_score": 69.3,
+      "risk_level": "MEDIUM",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Fight-like motion pattern (classifier)",
+        "Unusual movement pattern for this scene"
+      ],
+      "recommended_action": "Monitor this camera; review if the pattern continues.",
+      "n_persons": 2,
+      "track_ids": [
+        7,
+        8
+      ],
+      "involved_ids": [],
+      "max_speed": 0.5,
+      "motion_intensity": 0.177,
+      "states": {
+        "7": "standing",
+        "8": "standing"
+      }
+    },
+    {
+      "t_start": 9.52,
+      "t_end": 11.4,
+      "fight_prob": 0.411,
+      "fight_detected": false,
+      "anomaly_pct": 0.9961,
+      "risk_score": 64.7,
+      "risk_level": "MEDIUM",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Unusual movement pattern for this scene"
+      ],
+      "recommended_action": "Monitor this camera; review if the pattern continues.",
+      "n_persons": 2,
+      "track_ids": [
+        7,
+        8
+      ],
+      "involved_ids": [],
+      "max_speed": 0.299,
+      "motion_intensity": 0.127,
+      "states": {
+        "7": "standing",
+        "8": "standing"
+      }
+    },
+    {
+      "t_start": 10.0,
+      "t_end": 11.88,
+      "fight_prob": 0.2522,
+      "fight_detected": false,
+      "anomaly_pct": 0.9961,
+      "risk_score": 57.5,
+      "risk_level": "MEDIUM",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Unusual movement pattern for this scene"
+      ],
+      "recommended_action": "Monitor this camera; review if the pattern continues.",
+      "n_persons": 2,
+      "track_ids": [
+        7,
+        8
+      ],
+      "involved_ids": [],
+      "max_speed": 0.395,
+      "motion_intensity": 0.1066,
+      "states": {
+        "7": "standing",
+        "8": "walking"
+      }
+    },
+    {
+      "t_start": 10.52,
+      "t_end": 12.4,
+      "fight_prob": 0.0393,
+      "fight_detected": false,
+      "anomaly_pct": 0.6255,
+      "risk_score": 30.6,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 2,
+      "track_ids": [
+        7,
+        8,
+        9
+      ],
+      "involved_ids": [
+        8,
+        9
+      ],
+      "max_speed": 0.395,
+      "motion_intensity": 0.0262,
+      "states": {
+        "8": "standing",
+        "9": "standing"
+      }
+    },
+    {
+      "t_start": 11.0,
+      "t_end": 12.88,
+      "fight_prob": 0.0964,
+      "fight_detected": false,
+      "anomaly_pct": 1.0,
+      "risk_score": 36.2,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Unusual movement pattern for this scene"
+      ],
+      "recommended_action": "No action required.",
+      "n_persons": 1,
+      "track_ids": [
+        7,
+        8,
+        9
+      ],
+      "involved_ids": [
+        8,
+        9
+      ],
+      "max_speed": 0.667,
+      "motion_intensity": 0.058,
+      "states": {
+        "9": "walking"
+      }
+    },
+    {
+      "t_start": 11.52,
+      "t_end": 13.4,
+      "fight_prob": 0.1392,
+      "fight_detected": false,
+      "anomaly_pct": 1.0,
+      "risk_score": 40.3,
+      "risk_level": "MEDIUM",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Unusual movement pattern for this scene"
+      ],
+      "recommended_action": "Monitor this camera; review if the pattern continues.",
+      "n_persons": 1,
+      "track_ids": [
+        7,
+        8,
+        9
+      ],
+      "involved_ids": [],
+      "max_speed": 0.715,
+      "motion_intensity": 0.0545,
+      "states": {
+        "9": "standing"
+      }
+    },
+    {
+      "t_start": 12.0,
+      "t_end": 13.88,
+      "fight_prob": 0.1533,
+      "fight_detected": false,
+      "anomaly_pct": 1.0,
+      "risk_score": 42.8,
+      "risk_level": "MEDIUM",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Unusual movement pattern for this scene"
+      ],
+      "recommended_action": "Monitor this camera; review if the pattern continues.",
+      "n_persons": 1,
+      "track_ids": [
+        7,
+        8,
+        9
+      ],
+      "involved_ids": [],
+      "max_speed": 0.998,
+      "motion_intensity": 0.057,
+      "states": {
+        "9": "walking"
+      }
+    },
+    {
+      "t_start": 12.52,
+      "t_end": 14.4,
+      "fight_prob": 0.224,
+      "fight_detected": false,
+      "anomaly_pct": 1.0,
+      "risk_score": 46.2,
+      "risk_level": "MEDIUM",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Unusual movement pattern for this scene"
+      ],
+      "recommended_action": "Monitor this camera; review if the pattern continues.",
+      "n_persons": 1,
+      "track_ids": [
+        8,
+        9
+      ],
+      "involved_ids": [],
+      "max_speed": 0.998,
+      "motion_intensity": 0.0506,
+      "states": {
+        "9": "standing"
+      }
+    },
+    {
+      "t_start": 13.0,
+      "t_end": 14.88,
+      "fight_prob": 0.7082,
+      "fight_detected": false,
+      "anomaly_pct": 0.9382,
+      "risk_score": 59.0,
+      "risk_level": "MEDIUM",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Fight-like motion pattern (classifier)"
+      ],
+      "recommended_action": "Monitor this camera; review if the pattern continues.",
+      "n_persons": 1,
+      "track_ids": [
+        9
+      ],
+      "involved_ids": [],
+      "max_speed": 0.998,
+      "motion_intensity": 0.039,
+      "states": {
+        "9": "walking"
+      }
+    },
+    {
+      "t_start": 13.52,
+      "t_end": 15.4,
+      "fight_prob": 0.8124,
+      "fight_detected": true,
+      "anomaly_pct": 0.9614,
+      "risk_score": 70.6,
+      "risk_level": "CRITICAL",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Fight-like motion pattern (classifier)"
+      ],
+      "recommended_action": "Physical confrontation detected \u2013 security operator should review live footage immediately and dispatch personnel if confirmed.",
+      "n_persons": 1,
+      "track_ids": [
+        9
+      ],
+      "involved_ids": [],
+      "max_speed": 0.998,
+      "motion_intensity": 0.0958,
+      "states": {
+        "9": "standing"
+      }
+    },
+    {
+      "t_start": 14.0,
+      "t_end": 15.88,
+      "fight_prob": 0.8523,
+      "fight_detected": true,
+      "anomaly_pct": 0.9305,
+      "risk_score": 76.8,
+      "risk_level": "CRITICAL",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Fight-like motion pattern (classifier)"
+      ],
+      "recommended_action": "Physical confrontation detected \u2013 security operator should review live footage immediately and dispatch personnel if confirmed.",
+      "n_persons": 0,
+      "track_ids": [
+        9
+      ],
+      "involved_ids": [],
+      "max_speed": 0.851,
+      "motion_intensity": 0.1213,
+      "states": {}
+    },
+    {
+      "t_start": 14.52,
+      "t_end": 16.4,
+      "fight_prob": 0.9035,
+      "fight_detected": true,
+      "anomaly_pct": 0.9266,
+      "risk_score": 82.0,
+      "risk_level": "CRITICAL",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Fight-like motion pattern (classifier)"
+      ],
+      "recommended_action": "Physical confrontation detected \u2013 security operator should review live footage immediately and dispatch personnel if confirmed.",
+      "n_persons": 0,
+      "track_ids": [
+        9
+      ],
+      "involved_ids": [],
+      "max_speed": 0.851,
+      "motion_intensity": 0.1687,
+      "states": {}
+    },
+    {
+      "t_start": 15.0,
+      "t_end": 16.88,
+      "fight_prob": 0.8664,
+      "fight_detected": true,
+      "anomaly_pct": 0.8996,
+      "risk_score": 82.2,
+      "risk_level": "CRITICAL",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Fight-like motion pattern (classifier)"
+      ],
+      "recommended_action": "Physical confrontation detected \u2013 security operator should review live footage immediately and dispatch personnel if confirmed.",
+      "n_persons": 0,
+      "track_ids": [
+        9,
+        10
+      ],
+      "involved_ids": [],
+      "max_speed": 0.851,
+      "motion_intensity": 0.1549,
+      "states": {}
+    },
+    {
+      "t_start": 17.0,
+      "t_end": 18.88,
+      "fight_prob": 0.2468,
+      "fight_detected": false,
+      "anomaly_pct": 0.5753,
+      "risk_score": 52.8,
+      "risk_level": "MEDIUM",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "Monitor this camera; review if the pattern continues.",
+      "n_persons": 2,
+      "track_ids": [
+        1,
+        2
+      ],
+      "involved_ids": [
+        1,
+        2
+      ],
+      "max_speed": 0.393,
+      "motion_intensity": 0.0384,
+      "states": {
+        "1": "standing",
+        "2": "walking"
+      }
+    }
+  ],
+  "files": {
+    "annotated_video": "annotated.mp4",
+    "original_video": "original.mp4"
+  }
+}

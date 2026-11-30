@@ -1,0 +1,1680 @@
+{
+  "summary": {
+    "job_id": "eval_demo_crowd_walkway_ucsd_test004",
+    "camera_id": "EVAL",
+    "video": "demo_crowd_walkway_ucsd_test004.mp4",
+    "meta": {
+      "fps": 10.0,
+      "frames": 180,
+      "width": 720,
+      "height": 480,
+      "duration": 18.0
+    },
+    "analysed_windows": 33,
+    "processing_time_s": 8.7,
+    "max_persons": 10,
+    "unique_tracks": 16,
+    "max_fight_prob": 0.2642,
+    "max_risk_score": 38.6,
+    "events_by_level": {
+      "LOW": 0,
+      "MEDIUM": 0,
+      "HIGH": 0,
+      "CRITICAL": 0
+    },
+    "models": {
+      "fight_model": "mlp_fusion",
+      "fight_threshold": 0.6118822851138194,
+      "fight_test_metrics": {
+        "n": 107,
+        "positives": 52,
+        "threshold": 0.6118822851138194,
+        "accuracy": 0.8317757009345794,
+        "precision": 0.9047619047619048,
+        "recall": 0.7307692307692307,
+        "f1": 0.8085106382978723,
+        "fpr": 0.07272727272727272,
+        "fnr": 0.2692307692307692,
+        "confusion_matrix": [
+          [
+            51,
+            4
+          ],
+          [
+            14,
+            38
+          ]
+        ],
+        "roc_auc": 0.9048951048951048,
+        "pr_auc": 0.8624726095795996
+      },
+      "anomaly_model": "generic_knn",
+      "detector": "nanodet",
+      "risk_mode": "calibrated_indicator_fusion",
+      "risk_levels": {
+        "medium": 38.289303339696225,
+        "high": 72.30476466658415
+      }
+    },
+    "disclaimer": "Automated, advisory output. A human operator must review footage before any action. Risk scores describe observed movement patterns, not intentions."
+  },
+  "events": [],
+  "timeline": [
+    {
+      "t_start": 0.0,
+      "t_end": 1.9,
+      "fight_prob": 0.0086,
+      "fight_detected": false,
+      "anomaly_pct": 0.8378,
+      "risk_score": 0.8,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 6,
+      "track_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "involved_ids": [],
+      "max_speed": 0.675,
+      "motion_intensity": 0.332,
+      "states": {
+        "2": "walking",
+        "3": "walking",
+        "4": "walking",
+        "5": "walking",
+        "6": "walking",
+        "7": "standing"
+      }
+    },
+    {
+      "t_start": 0.5,
+      "t_end": 2.4,
+      "fight_prob": 0.0079,
+      "fight_detected": false,
+      "anomaly_pct": 0.7529,
+      "risk_score": 0.8,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 6,
+      "track_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "involved_ids": [],
+      "max_speed": 0.675,
+      "motion_intensity": 0.3528,
+      "states": {
+        "2": "standing",
+        "3": "walking",
+        "4": "walking",
+        "5": "walking",
+        "6": "walking",
+        "7": "walking"
+      }
+    },
+    {
+      "t_start": 1.0,
+      "t_end": 2.9,
+      "fight_prob": 0.0098,
+      "fight_detected": false,
+      "anomaly_pct": 0.7606,
+      "risk_score": 0.9,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 6,
+      "track_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "involved_ids": [],
+      "max_speed": 0.837,
+      "motion_intensity": 0.3504,
+      "states": {
+        "2": "walking",
+        "3": "standing",
+        "4": "walking",
+        "5": "walking",
+        "6": "walking",
+        "7": "walking"
+      }
+    },
+    {
+      "t_start": 1.5,
+      "t_end": 3.4,
+      "fight_prob": 0.0116,
+      "fight_detected": false,
+      "anomaly_pct": 0.7992,
+      "risk_score": 1.0,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 6,
+      "track_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "involved_ids": [],
+      "max_speed": 0.887,
+      "motion_intensity": 0.3373,
+      "states": {
+        "2": "walking",
+        "3": "walking",
+        "4": "walking",
+        "5": "walking",
+        "6": "walking",
+        "7": "standing"
+      }
+    },
+    {
+      "t_start": 2.0,
+      "t_end": 3.9,
+      "fight_prob": 0.0115,
+      "fight_detected": false,
+      "anomaly_pct": 0.7683,
+      "risk_score": 1.0,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 7,
+      "track_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "involved_ids": [],
+      "max_speed": 0.919,
+      "motion_intensity": 0.3349,
+      "states": {
+        "2": "standing",
+        "3": "walking",
+        "4": "standing",
+        "5": "walking",
+        "6": "walking",
+        "7": "walking",
+        "8": "standing"
+      }
+    },
+    {
+      "t_start": 2.5,
+      "t_end": 4.4,
+      "fight_prob": 0.0226,
+      "fight_detected": false,
+      "anomaly_pct": 0.5907,
+      "risk_score": 1.6,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 6,
+      "track_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "involved_ids": [
+        2,
+        6
+      ],
+      "max_speed": 0.919,
+      "motion_intensity": 0.3639,
+      "states": {
+        "2": "walking",
+        "3": "standing",
+        "4": "standing",
+        "6": "walking",
+        "7": "standing",
+        "8": "standing"
+      }
+    },
+    {
+      "t_start": 3.0,
+      "t_end": 4.9,
+      "fight_prob": 0.0308,
+      "fight_detected": false,
+      "anomaly_pct": 0.6409,
+      "risk_score": 2.3,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 6,
+      "track_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "involved_ids": [
+        2,
+        6
+      ],
+      "max_speed": 0.919,
+      "motion_intensity": 0.391,
+      "states": {
+        "2": "walking",
+        "3": "walking",
+        "4": "walking",
+        "6": "standing",
+        "7": "walking",
+        "8": "standing"
+      }
+    },
+    {
+      "t_start": 3.5,
+      "t_end": 5.4,
+      "fight_prob": 0.0426,
+      "fight_detected": false,
+      "anomaly_pct": 0.5444,
+      "risk_score": 3.2,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 5,
+      "track_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "involved_ids": [
+        2,
+        6
+      ],
+      "max_speed": 0.919,
+      "motion_intensity": 0.4251,
+      "states": {
+        "2": "standing",
+        "3": "walking",
+        "4": "walking",
+        "7": "walking",
+        "9": "standing"
+      }
+    },
+    {
+      "t_start": 4.0,
+      "t_end": 5.9,
+      "fight_prob": 0.0277,
+      "fight_detected": false,
+      "anomaly_pct": 0.3938,
+      "risk_score": 2.9,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 6,
+      "track_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "involved_ids": [
+        9,
+        10
+      ],
+      "max_speed": 0.723,
+      "motion_intensity": 0.4263,
+      "states": {
+        "2": "standing",
+        "3": "standing",
+        "4": "walking",
+        "7": "standing",
+        "9": "walking",
+        "10": "standing"
+      }
+    },
+    {
+      "t_start": 4.5,
+      "t_end": 6.4,
+      "fight_prob": 0.0284,
+      "fight_detected": false,
+      "anomaly_pct": 0.5869,
+      "risk_score": 2.8,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 7,
+      "track_ids": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "involved_ids": [
+        2,
+        6,
+        9,
+        10
+      ],
+      "max_speed": 0.904,
+      "motion_intensity": 0.401,
+      "states": {
+        "2": "walking",
+        "3": "walking",
+        "4": "walking",
+        "6": "walking",
+        "7": "walking",
+        "9": "standing",
+        "10": "walking"
+      }
+    },
+    {
+      "t_start": 5.0,
+      "t_end": 6.9,
+      "fight_prob": 0.0475,
+      "fight_detected": false,
+      "anomaly_pct": 0.6332,
+      "risk_score": 3.7,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 7,
+      "track_ids": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "involved_ids": [
+        2,
+        6,
+        9,
+        10
+      ],
+      "max_speed": 0.904,
+      "motion_intensity": 0.3796,
+      "states": {
+        "2": "standing",
+        "3": "walking",
+        "4": "walking",
+        "6": "standing",
+        "7": "walking",
+        "9": "walking",
+        "10": "standing"
+      }
+    },
+    {
+      "t_start": 5.5,
+      "t_end": 7.4,
+      "fight_prob": 0.023,
+      "fight_detected": false,
+      "anomaly_pct": 0.3127,
+      "risk_score": 2.9,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 8,
+      "track_ids": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "involved_ids": [
+        2,
+        4,
+        6,
+        9,
+        10
+      ],
+      "max_speed": 0.904,
+      "motion_intensity": 0.3482,
+      "states": {
+        "2": "standing",
+        "3": "standing",
+        "4": "walking",
+        "6": "walking",
+        "7": "standing",
+        "9": "walking",
+        "10": "walking",
+        "11": "walking"
+      }
+    },
+    {
+      "t_start": 6.0,
+      "t_end": 7.9,
+      "fight_prob": 0.0092,
+      "fight_detected": false,
+      "anomaly_pct": 0.2008,
+      "risk_score": 1.9,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 8,
+      "track_ids": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "involved_ids": [
+        2,
+        4,
+        9,
+        10
+      ],
+      "max_speed": 0.904,
+      "motion_intensity": 0.3461,
+      "states": {
+        "2": "walking",
+        "3": "walking",
+        "4": "standing",
+        "6": "standing",
+        "7": "standing",
+        "9": "walking",
+        "10": "walking",
+        "11": "walking"
+      }
+    },
+    {
+      "t_start": 6.5,
+      "t_end": 8.4,
+      "fight_prob": 0.0088,
+      "fight_detected": false,
+      "anomaly_pct": 0.1004,
+      "risk_score": 1.4,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 8,
+      "track_ids": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12
+      ],
+      "involved_ids": [
+        9,
+        10
+      ],
+      "max_speed": 0.75,
+      "motion_intensity": 0.3463,
+      "states": {
+        "2": "standing",
+        "3": "walking",
+        "6": "walking",
+        "7": "walking",
+        "9": "walking",
+        "10": "walking",
+        "11": "standing",
+        "12": "walking"
+      }
+    },
+    {
+      "t_start": 7.0,
+      "t_end": 8.9,
+      "fight_prob": 0.0118,
+      "fight_detected": false,
+      "anomaly_pct": 0.2239,
+      "risk_score": 1.2,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 9,
+      "track_ids": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12
+      ],
+      "involved_ids": [
+        2,
+        4,
+        9,
+        10
+      ],
+      "max_speed": 0.75,
+      "motion_intensity": 0.3453,
+      "states": {
+        "2": "walking",
+        "3": "standing",
+        "4": "standing",
+        "6": "walking",
+        "7": "walking",
+        "9": "walking",
+        "10": "walking",
+        "11": "standing",
+        "12": "walking"
+      }
+    },
+    {
+      "t_start": 7.5,
+      "t_end": 9.4,
+      "fight_prob": 0.0162,
+      "fight_detected": false,
+      "anomaly_pct": 0.1892,
+      "risk_score": 1.4,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 10,
+      "track_ids": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "involved_ids": [
+        2,
+        4,
+        7,
+        9,
+        10,
+        13
+      ],
+      "max_speed": 0.782,
+      "motion_intensity": 0.3395,
+      "states": {
+        "2": "walking",
+        "3": "walking",
+        "4": "walking",
+        "6": "standing",
+        "7": "walking",
+        "9": "walking",
+        "10": "walking",
+        "11": "standing",
+        "12": "walking",
+        "14": "standing"
+      }
+    },
+    {
+      "t_start": 8.0,
+      "t_end": 9.9,
+      "fight_prob": 0.0205,
+      "fight_detected": false,
+      "anomaly_pct": 0.3745,
+      "risk_score": 1.7,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 10,
+      "track_ids": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "involved_ids": [
+        2,
+        4,
+        6,
+        7,
+        9,
+        10,
+        13
+      ],
+      "max_speed": 0.782,
+      "motion_intensity": 0.3527,
+      "states": {
+        "2": "walking",
+        "3": "walking",
+        "4": "walking",
+        "6": "walking",
+        "7": "walking",
+        "9": "standing",
+        "10": "walking",
+        "11": "walking",
+        "13": "walking",
+        "14": "walking"
+      }
+    },
+    {
+      "t_start": 8.5,
+      "t_end": 10.4,
+      "fight_prob": 0.0135,
+      "fight_detected": false,
+      "anomaly_pct": 0.3127,
+      "risk_score": 1.5,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 9,
+      "track_ids": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "involved_ids": [
+        7,
+        9,
+        10,
+        13
+      ],
+      "max_speed": 0.782,
+      "motion_intensity": 0.3585,
+      "states": {
+        "2": "walking",
+        "3": "walking",
+        "4": "walking",
+        "7": "walking",
+        "9": "walking",
+        "10": "walking",
+        "11": "standing",
+        "13": "standing",
+        "14": "standing"
+      }
+    },
+    {
+      "t_start": 9.0,
+      "t_end": 10.9,
+      "fight_prob": 0.0087,
+      "fight_detected": false,
+      "anomaly_pct": 0.1506,
+      "risk_score": 1.2,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 8,
+      "track_ids": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "involved_ids": [
+        7,
+        9,
+        10,
+        13
+      ],
+      "max_speed": 0.809,
+      "motion_intensity": 0.3694,
+      "states": {
+        "2": "walking",
+        "3": "walking",
+        "4": "walking",
+        "7": "standing",
+        "9": "walking",
+        "10": "standing",
+        "11": "standing",
+        "14": "walking"
+      }
+    },
+    {
+      "t_start": 9.5,
+      "t_end": 11.4,
+      "fight_prob": 0.011,
+      "fight_detected": false,
+      "anomaly_pct": 0.2278,
+      "risk_score": 1.1,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 9,
+      "track_ids": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "involved_ids": [
+        7,
+        9,
+        10,
+        13,
+        14
+      ],
+      "max_speed": 0.809,
+      "motion_intensity": 0.3949,
+      "states": {
+        "2": "walking",
+        "3": "walking",
+        "4": "walking",
+        "7": "walking",
+        "9": "standing",
+        "10": "walking",
+        "11": "standing",
+        "13": "walking",
+        "14": "walking"
+      }
+    },
+    {
+      "t_start": 10.0,
+      "t_end": 11.9,
+      "fight_prob": 0.0133,
+      "fight_detected": false,
+      "anomaly_pct": 0.166,
+      "risk_score": 1.2,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 9,
+      "track_ids": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        10,
+        11,
+        13,
+        14
+      ],
+      "involved_ids": [
+        2,
+        3,
+        7,
+        9,
+        10,
+        13,
+        14
+      ],
+      "max_speed": 0.809,
+      "motion_intensity": 0.3797,
+      "states": {
+        "2": "walking",
+        "3": "standing",
+        "4": "walking",
+        "7": "walking",
+        "9": "walking",
+        "10": "walking",
+        "11": "standing",
+        "13": "standing",
+        "14": "walking"
+      }
+    },
+    {
+      "t_start": 10.5,
+      "t_end": 12.4,
+      "fight_prob": 0.0471,
+      "fight_detected": false,
+      "anomaly_pct": 0.1351,
+      "risk_score": 2.8,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 8,
+      "track_ids": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        10,
+        11,
+        13,
+        14
+      ],
+      "involved_ids": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        10,
+        13,
+        14
+      ],
+      "max_speed": 0.959,
+      "motion_intensity": 0.3615,
+      "states": {
+        "2": "walking",
+        "3": "walking",
+        "4": "standing",
+        "7": "walking",
+        "9": "walking",
+        "10": "standing",
+        "11": "standing",
+        "13": "walking"
+      }
+    },
+    {
+      "t_start": 11.0,
+      "t_end": 12.9,
+      "fight_prob": 0.0596,
+      "fight_detected": false,
+      "anomaly_pct": 0.3359,
+      "risk_score": 4.2,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 3,
+      "track_ids": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        10,
+        11,
+        13,
+        14
+      ],
+      "involved_ids": [
+        4,
+        7,
+        9,
+        10,
+        13
+      ],
+      "max_speed": 0.959,
+      "motion_intensity": 0.3191,
+      "states": {
+        "3": "standing",
+        "7": "standing",
+        "11": "standing"
+      }
+    },
+    {
+      "t_start": 11.5,
+      "t_end": 13.4,
+      "fight_prob": 0.2642,
+      "fight_detected": false,
+      "anomaly_pct": 0.7799,
+      "risk_score": 15.1,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.041,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 7,
+      "track_ids": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15
+      ],
+      "involved_ids": [
+        2,
+        3,
+        7,
+        9,
+        10,
+        13
+      ],
+      "max_speed": 0.959,
+      "motion_intensity": 0.4052,
+      "states": {
+        "2": "walking",
+        "3": "walking",
+        "7": "standing",
+        "9": "standing",
+        "10": "walking",
+        "11": "walking",
+        "15": "walking"
+      }
+    },
+    {
+      "t_start": 12.0,
+      "t_end": 13.9,
+      "fight_prob": 0.1556,
+      "fight_detected": false,
+      "anomaly_pct": 0.9498,
+      "risk_score": 31.4,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.837,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Escalating movement intensity"
+      ],
+      "recommended_action": "No action required.",
+      "n_persons": 7,
+      "track_ids": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15
+      ],
+      "involved_ids": [
+        2,
+        3,
+        9,
+        10
+      ],
+      "max_speed": 0.959,
+      "motion_intensity": 0.5091,
+      "states": {
+        "2": "walking",
+        "3": "walking",
+        "7": "standing",
+        "9": "standing",
+        "10": "standing",
+        "11": "standing",
+        "15": "walking"
+      }
+    },
+    {
+      "t_start": 12.5,
+      "t_end": 14.4,
+      "fight_prob": 0.1153,
+      "fight_detected": false,
+      "anomaly_pct": 0.9768,
+      "risk_score": 38.6,
+      "risk_level": "MEDIUM",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.528,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [
+        "Escalating movement intensity"
+      ],
+      "recommended_action": "Monitor this camera; review if the pattern continues.",
+      "n_persons": 7,
+      "track_ids": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        10,
+        11,
+        13,
+        15
+      ],
+      "involved_ids": [
+        2,
+        3,
+        9,
+        10
+      ],
+      "max_speed": 0.909,
+      "motion_intensity": 0.6297,
+      "states": {
+        "2": "walking",
+        "3": "walking",
+        "7": "walking",
+        "9": "walking",
+        "10": "walking",
+        "11": "standing",
+        "15": "walking"
+      }
+    },
+    {
+      "t_start": 13.0,
+      "t_end": 14.9,
+      "fight_prob": 0.0808,
+      "fight_detected": false,
+      "anomaly_pct": 0.9305,
+      "risk_score": 28.2,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 8,
+      "track_ids": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        10,
+        11,
+        13,
+        15
+      ],
+      "involved_ids": [
+        2,
+        4,
+        7,
+        9,
+        10,
+        13
+      ],
+      "max_speed": 0.956,
+      "motion_intensity": 0.769,
+      "states": {
+        "2": "standing",
+        "3": "walking",
+        "4": "standing",
+        "7": "walking",
+        "9": "standing",
+        "11": "standing",
+        "13": "standing",
+        "15": "walking"
+      }
+    },
+    {
+      "t_start": 13.5,
+      "t_end": 15.4,
+      "fight_prob": 0.0561,
+      "fight_detected": false,
+      "anomaly_pct": 0.9266,
+      "risk_score": 21.3,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 8,
+      "track_ids": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        10,
+        11,
+        13,
+        15,
+        16
+      ],
+      "involved_ids": [
+        2,
+        4,
+        7,
+        9,
+        13
+      ],
+      "max_speed": 1.054,
+      "motion_intensity": 0.7692,
+      "states": {
+        "2": "walking",
+        "3": "walking",
+        "4": "standing",
+        "9": "standing",
+        "11": "walking",
+        "13": "walking",
+        "15": "walking",
+        "16": "standing"
+      }
+    },
+    {
+      "t_start": 14.0,
+      "t_end": 15.9,
+      "fight_prob": 0.0633,
+      "fight_detected": false,
+      "anomaly_pct": 0.9266,
+      "risk_score": 18.2,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 7,
+      "track_ids": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        10,
+        11,
+        13,
+        15,
+        16
+      ],
+      "involved_ids": [
+        2,
+        4,
+        9,
+        13
+      ],
+      "max_speed": 1.112,
+      "motion_intensity": 0.7692,
+      "states": {
+        "2": "walking",
+        "3": "walking",
+        "4": "walking",
+        "9": "walking",
+        "11": "standing",
+        "13": "walking",
+        "15": "walking"
+      }
+    },
+    {
+      "t_start": 14.5,
+      "t_end": 16.4,
+      "fight_prob": 0.0338,
+      "fight_detected": false,
+      "anomaly_pct": 0.8919,
+      "risk_score": 10.7,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 7,
+      "track_ids": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        10,
+        11,
+        13,
+        15,
+        16
+      ],
+      "involved_ids": [
+        2,
+        3,
+        4,
+        9,
+        13
+      ],
+      "max_speed": 1.112,
+      "motion_intensity": 0.766,
+      "states": {
+        "2": "standing",
+        "3": "standing",
+        "4": "walking",
+        "9": "standing",
+        "11": "walking",
+        "13": "standing",
+        "15": "walking"
+      }
+    },
+    {
+      "t_start": 15.0,
+      "t_end": 16.9,
+      "fight_prob": 0.0494,
+      "fight_detected": false,
+      "anomaly_pct": 0.888,
+      "risk_score": 7.7,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.0,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 8,
+      "track_ids": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        11,
+        13,
+        15,
+        16
+      ],
+      "involved_ids": [
+        2,
+        3,
+        4,
+        9,
+        13,
+        15
+      ],
+      "max_speed": 1.112,
+      "motion_intensity": 0.7545,
+      "states": {
+        "2": "standing",
+        "3": "walking",
+        "4": "standing",
+        "9": "walking",
+        "11": "standing",
+        "13": "walking",
+        "15": "walking",
+        "16": "walking"
+      }
+    },
+    {
+      "t_start": 15.5,
+      "t_end": 17.4,
+      "fight_prob": 0.125,
+      "fight_detected": false,
+      "anomaly_pct": 0.9151,
+      "risk_score": 13.3,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.09,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 6,
+      "track_ids": [
+        2,
+        3,
+        4,
+        9,
+        11,
+        13,
+        15,
+        16
+      ],
+      "involved_ids": [
+        2,
+        3,
+        4,
+        13,
+        15
+      ],
+      "max_speed": 1.112,
+      "motion_intensity": 0.7299,
+      "states": {
+        "3": "standing",
+        "4": "walking",
+        "11": "standing",
+        "13": "walking",
+        "15": "walking",
+        "16": "standing"
+      }
+    },
+    {
+      "t_start": 16.0,
+      "t_end": 17.9,
+      "fight_prob": 0.1742,
+      "fight_detected": false,
+      "anomaly_pct": 0.8726,
+      "risk_score": 16.0,
+      "risk_level": "LOW",
+      "indicators": {
+        "rapid_approach": 0.0,
+        "repeated_contact": 0.0,
+        "intense_interaction": 0.0,
+        "escalating_motion": 0.0,
+        "sudden_aggressive": 0.09,
+        "chasing": 0.0,
+        "fall_struggle": 0.0
+      },
+      "observed_behaviour": [],
+      "recommended_action": "No action required.",
+      "n_persons": 7,
+      "track_ids": [
+        2,
+        3,
+        4,
+        9,
+        11,
+        13,
+        15,
+        16
+      ],
+      "involved_ids": [
+        2,
+        3,
+        4,
+        9,
+        13,
+        15
+      ],
+      "max_speed": 1.015,
+      "motion_intensity": 0.6921,
+      "states": {
+        "2": "walking",
+        "3": "walking",
+        "4": "walking",
+        "9": "walking",
+        "11": "standing",
+        "13": "standing",
+        "15": "walking"
+      }
+    }
+  ],
+  "files": {
+    "annotated_video": "annotated.mp4",
+    "original_video": "original.mp4"
+  }
+}

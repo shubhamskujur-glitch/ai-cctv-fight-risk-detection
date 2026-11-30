@@ -5,20 +5,18 @@ __pycache__/
 .pytest_cache/
 *.log
 
-# Secrets (passwords, e-mail and Telegram settings) - never upload
-.env
-
-# Large or private data (download with training/download_datasets.py)
-datasets/raw/
-datasets/processed/features/
-
-# Runtime output of the dashboard
-outputs/uploads/
-outputs/annotated_videos/
-outputs/event_reports/
-outputs/alert_clips/
-outputs/surveillance.db
-
 # Build tools / checkpoints
 frontend/node_modules/
 models/fight_detection/checkpoints/
+
+# Too large for GitHub (single files over 100 MB are rejected)
+/outputs/annotated_videos/20261129_162227_f8ad68/annotated_raw.avi
+/outputs/annotated_videos/20261129_162438_af99fb/annotated.mp4
+/outputs/annotated_videos/20261129_162438_af99fb/original.mp4
+/outputs/annotated_videos/20261129_184400_80198f/annotated.mp4
+/outputs/annotated_videos/20261129_184400_80198f/original.mp4
+/outputs/uploads/20261129_162227_f8ad68.mp4
+/outputs/uploads/20261129_162438_af99fb.mp4
+/outputs/uploads/20261129_184400_80198f.mp4
+/outputs/uploads/20261129_205716_4a85fb.mp4
+/outputs/uploads/20261129_205849_8e1072.mp4

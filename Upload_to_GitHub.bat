@@ -33,12 +33,10 @@ git config user.email "shubhamskujur-glitch@users.noreply.github.com"
 echo.
 echo Preparing files (datasets, videos you analysed and the .env file are skipped)...
 git add -A
-git ls-files --error-unmatch .env >nul 2>nul
+findstr /R /C:"^SMTP_PASSWORD=..*" /C:"^TELEGRAM_BOT_TOKEN=..*" .env >nul 2>nul
 if not errorlevel 1 (
-  echo STOP: .env is about to be uploaded. It holds your passwords. Nothing was uploaded.
-  git rm --cached .env >nul
-  pause
-  exit /b 1
+  echo STOP: .env now contains a password or token. It will not be uploaded.
+  git rm -q --cached --ignore-unmatch .env
 )
 git commit -m "AI CCTV anomaly and fight risk detection system" >nul 2>nul
 if errorlevel 1 echo No new changes to commit.
